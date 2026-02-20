@@ -1,0 +1,7 @@
+{
+  "name": "ảnh sàn outfit",
+  "description": "Biến ảnh quần áo đơn giản thành ảnh lifestyle flatlay chuyên nghiệp cho TikTok, Shopee và Instagram với phong cách tối giản.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
